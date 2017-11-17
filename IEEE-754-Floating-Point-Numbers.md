@@ -1,4 +1,4 @@
-# IEEE-754 Floating Point Numbers
+# IEEE 754 Floating Point Numbers
 
 IEEE-754 defines a floating point format commonly found in computer science. It is also the primary format used in the x86 platform.
 
